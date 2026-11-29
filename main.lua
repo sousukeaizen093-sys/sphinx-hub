@@ -14,8 +14,6 @@ local RunService = game:GetService("RunService")
 
 local LocalPlayer = Players.LocalPlayer
 local DiscordInvite = "https://discord.gg/EQm5YhN2b"
-local LogoURL = "https://i.imgur.com/wjtcxlk.png"
-local FallbackAssetId = "rbxassetid://1234567890"
 
 local KeyDatabase = {
 	Free = {
